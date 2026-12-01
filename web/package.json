@@ -15,7 +15,7 @@
     "build:api": "node scripts/build-api-test.mjs"
   },
   "dependencies": {
-    "@vercel/functions": "^3.11.4",
+    "@vercel/functions": "^3.12.0",
     "firebase": "^11.10.0",
     "firebase-admin": "^13.10.0",
     "qrcode": "^1.5.4",
