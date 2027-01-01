@@ -15,7 +15,7 @@
     "build:api": "node scripts/build-api-test.mjs"
   },
   "dependencies": {
-    "@vercel/functions": "^3.11.4",
+    "@vercel/functions": "^3.13.0",
     "firebase": "^11.10.0",
     "firebase-admin": "^13.10.0",
     "qrcode": "^1.5.4",
@@ -23,9 +23,9 @@
     "react-dom": "^19.1.0"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@types/qrcode": "^1.5.5",
-    "@types/react": "^19.1.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.1.0",
     "@vitejs/plugin-react": "^4.6.0",
     "typescript": "~5.9.3",
